@@ -1,8 +1,81 @@
 {
-  "lastUpdated": "2026-12-12T02:56:45.243Z",
-  "total": 305,
-  "totalWithSetlist": 169,
+  "lastUpdated": "2026-12-13T01:38:33.983Z",
+  "total": 306,
+  "totalWithSetlist": 170,
   "setlists": [
+    {
+      "id": "437b8fbb",
+      "date": "2026-12-12",
+      "venue": "Sydenham Green Skatepark",
+      "city": "Sydney",
+      "state": "New South Wales",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -33.8678499639382,
+      "lng": 151.207323074341,
+      "tour": null,
+      "setlistFmUrl": "https://www.setlist.fm/setlist/middle-kids/2026/sydenham-green-skatepark-sydney-australia-437b8fbb.html",
+      "songs": [
+        {
+          "name": "Edge of Town",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Stacking Chairs",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Mistake",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Big Freak",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "All the Small Things",
+          "tape": false,
+          "encore": 0,
+          "cover": {
+            "name": "blink‐182"
+          },
+          "info": null
+        },
+        {
+          "name": "Never Start",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Cellophane (Brain)",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Your Love",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": null
+        }
+      ]
+    },
     {
       "id": "4b7ae70e",
       "date": "2026-11-27",
