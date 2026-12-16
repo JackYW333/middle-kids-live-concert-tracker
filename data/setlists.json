@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T04:34:54.458Z",
+  "lastUpdated": "2026-12-16T19:42:44.704Z",
   "total": 306,
   "totalWithSetlist": 170,
   "setlists": [
@@ -32,6 +32,13 @@
         },
         {
           "name": "Mistake",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Prepared for Anything",
           "tape": false,
           "encore": 0,
           "cover": null,
